@@ -523,6 +523,22 @@ wwv_flow_imp_page.create_page_button(
 ,p_button_position=>'CHANGE'
 ,p_button_redirect_url=>'f?p=&APP_ID.:6:&SESSION.::&DEBUG.:::'
 );
+wwv_flow_imp_page.create_page_item(
+ p_id=>wwv_flow_imp.id(4113664022670)
+,p_name=>'P4_NEW'
+,p_item_sequence=>10
+,p_item_plug_id=>wwv_flow_imp.id(326918892364611778)
+,p_item_default=>'5555'
+,p_prompt=>'New'
+,p_source_type=>'ALWAYS_NULL'
+,p_display_as=>'NATIVE_NUMBER_FIELD'
+,p_cSize=>30
+,p_field_template=>1612549609962752680
+,p_item_template_options=>'#DEFAULT#'
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'number_alignment', 'left',
+  'virtual_keyboard', 'decimal')).to_clob
+);
 wwv_flow_imp_page.create_page_da_event(
  p_id=>wwv_flow_imp.id(59858239725809711)
 ,p_name=>'Open Search Region'

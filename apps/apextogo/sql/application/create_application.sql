@@ -57,7 +57,7 @@ wwv_imp_workspace.create_flow(
 ,p_substitution_value_01=>'APEXToGo'
 ,p_file_prefix=>nvl(wwv_flow_application_install.get_static_app_file_prefix,'')
 ,p_files_version=>855
-,p_version_scn=>'296434545'
+,p_version_scn=>'23175209'
 ,p_print_server_type=>'NATIVE'
 ,p_file_storage=>'DB'
 ,p_is_pwa=>'Y'
@@ -67,7 +67,7 @@ wwv_imp_workspace.create_flow(
 ,p_pwa_manifest_orientation=>'any'
 ,p_pwa_manifest_theme_color=>'#ffffff'
 ,p_pwa_is_push_enabled=>'Y'
-,p_pwa_push_credential_id=>22564482807709646
+,p_pwa_push_credential_id=>57862642389573357
 ,p_copyright_banner=>wwv_flow_string.join(wwv_flow_t_varchar2(
 'Name: #APP_NAME#',
 'Copyright (c)2012, #YEAR# Oracle and/or its affiliates.',

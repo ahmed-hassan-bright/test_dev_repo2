@@ -610,6 +610,29 @@ page 4 (
 
     )
 
+    pageItem P4_NEW (
+        type: numberField
+        label {
+            label: New
+            alignment: left
+        }
+        layout {
+            sequence: 10
+            region: @categories
+            slot: regionBody
+            alignment: left
+        }
+        appearance {
+            template: @/optional-floating
+            templateOptions: #DEFAULT#
+            width: 30
+        }
+        default {
+            type: static
+            staticValue: 5555
+        }
+    )
+
     button search (
         buttonName: SEARCH
         label: Search APEXToGo...
