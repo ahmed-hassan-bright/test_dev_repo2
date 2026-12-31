@@ -6,4 +6,7 @@
 <include file="changes/upload/apextogo/stage.changelog.xml" relativeToChangelogFile="true"/>
 <include file="changes/feature/ahmed.hassan/aaa/stage.changelog.xml" relativeToChangelogFile="true"/>
 <!--CHANGES-->
+<changeSet id="release-1.1" author="APP">
+<tagDatabase tag="1.1"/>
+</changeSet>
 </databaseChangeLog>

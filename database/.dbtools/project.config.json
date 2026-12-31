@@ -8,7 +8,7 @@
   "schemas": [
     "APP"
   ],
-  "lastReleaseVersion": "",
+  "lastReleaseVersion": "1.1",
   "apex": {
     "apexlang": false
   },
@@ -51,9 +51,10 @@
   "git": {
     "protectedBranches": [
       "main",
-      "master"
+      "master",
+      "version/1"
     ],
-    "defaultBranch": "main"
+    "defaultBranch": "version/1"
   },
   "stage": {
     "excludeObjects": [
